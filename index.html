@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UIkit Портфолио</title>
+    <!-- UIkit CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/css/uikit.min.css"
+    />
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f0f2f5;
+      }
+      /* Hero */
+      .hero {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        padding: 8rem 0;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+      }
+      .hero p {
+        font-size: 1.5rem;
+      }
+      /* About */
+      #about img {
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+      /* Project Cards */
+      .uk-card-hover {
+        transition: transform 0.3s, box-shadow 0.3s;
+        border-radius: 12px;
+      }
+      .uk-card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 16px 30px rgba(0, 0, 0, 0.2);
+      }
+      .uk-card-title {
+        margin-top: 0.5rem;
+        text-align: center;
+      }
+      /* Contact */
+      #contact input,
+      #contact textarea {
+        border-radius: 8px;
+      }
+      #contact button {
+        border-radius: 8px;
+        transition: transform 0.2s;
+      }
+      #contact button:hover {
+        transform: scale(1.05);
+      }
+      /* Footer */
+      footer {
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        color: white;
+        text-align: center;
+        padding: 2rem 0;
+        margin-top: 2rem;
+      }
+      /* Navbar */
+      .uk-navbar-container {
+        background: #2a5298;
+      }
+      .uk-navbar-nav > li > a {
+        color: white !important;
+        font-weight: 500;
+      }
+      .uk-navbar-nav > li > a:hover {
+        color: #ffdd57 !important;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="uk-navbar-container" uk-navbar>
+      <div class="uk-navbar-left">
+        <a class="uk-navbar-item uk-logo" href="#">Портфолио</a>
+      </div>
+      <div class="uk-navbar-right">
+        <ul class="uk-navbar-nav">
+          <li><a href="#about">Мен жөнүндө</a></li>
+          <li><a href="#projects">Долбоорлор</a></li>
+          <li><a href="#contact">Байланыш</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="uk-container">
+        <h1>Менин Аты-жөнүм</h1>
+        <p>Frontend Developer | UIkit + JS</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="uk-section uk-section-muted" id="about">
+      <div class="uk-container">
+        <h2 class="uk-heading-medium uk-text-center">Мен жөнүндө</h2>
+        <div class="uk-grid-match uk-child-width-1-2@m uk-flex-middle" uk-grid>
+          <div>
+            <img
+              src="https://via.placeholder.com/600x400"
+              alt="Менин сүрөтүм"
+            />
+          </div>
+          <div>
+            <p>
+              Мен фронтенд боюнча иштейм. UIkit жана JavaScript менен
+              интерактивдүү жана адаптивдүү сайттарды түзүү менин күчтүү
+              жактарымдын бири. Мен ар дайым жаңы технологияларды үйрөнүп,
+              практикалык долбоорлорду жасап турам.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="uk-section" id="projects">
+      <div class="uk-container">
+        <h2 class="uk-heading-medium uk-text-center">Долбоорлор</h2>
+        <div class="uk-child-width-1-3@m uk-grid-small uk-grid-match" uk-grid>
+          <div>
+            <div
+              class="uk-card uk-card-default uk-card-hover uk-card-body"
+              uk-toggle="target: #modal1"
+            >
+              <img
+                src="https://via.placeholder.com/400x300"
+                alt="Project 1"
+                class="uk-border-rounded"
+              />
+              <h3 class="uk-card-title">Долбоор 1</h3>
+            </div>
+          </div>
+          <div>
+            <div
+              class="uk-card uk-card-default uk-card-hover uk-card-body"
+              uk-toggle="target: #modal2"
+            >
+              <img
+                src="https://via.placeholder.com/400x300"
+                alt="Project 2"
+                class="uk-border-rounded"
+              />
+              <h3 class="uk-card-title">Долбоор 2</h3>
+            </div>
+          </div>
+          <div>
+            <div
+              class="uk-card uk-card-default uk-card-hover uk-card-body"
+              uk-toggle="target: #modal3"
+            >
+              <img
+                src="https://via.placeholder.com/400x300"
+                alt="Project 3"
+                class="uk-border-rounded"
+              />
+              <h3 class="uk-card-title">Долбоор 3</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="modal1" uk-modal>
+      <div class="uk-modal-dialog uk-modal-body">
+        <h2 class="uk-modal-title">Долбоор 1</h2>
+        <p>Бул долбоор UIkit жана JS менен түзүлгөн.</p>
+        <button class="uk-modal-close" type="button">Close</button>
+      </div>
+    </div>
+
+    <div id="modal2" uk-modal>
+      <div class="uk-modal-dialog uk-modal-body">
+        <h2 class="uk-modal-title">Долбоор 2</h2>
+        <p>JS менен интерактив компоненттер кошулган.</p>
+        <button class="uk-modal-close" type="button">Close</button>
+      </div>
+    </div>
+
+    <div id="modal3" uk-modal>
+      <div class="uk-modal-dialog uk-modal-body">
+        <h2 class="uk-modal-title">Долбоор 3</h2>
+        <p>Бул долбоор адаптивдүү дизайн менен түзүлгөн.</p>
+        <button class="uk-modal-close" type="button">Close</button>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section class="uk-section uk-section-muted" id="contact">
+      <div class="uk-container">
+        <h2 class="uk-heading-medium uk-text-center">Байланыш</h2>
+        <form
+          id="contactForm"
+          class="uk-form-stacked uk-width-1-2@m uk-margin-auto"
+        >
+          <div class="uk-margin">
+            <label class="uk-form-label">Атың</label>
+            <input
+              class="uk-input"
+              type="text"
+              placeholder="Атыңызды жазыңыз"
+              required
+            />
+          </div>
+          <div class="uk-margin">
+            <label class="uk-form-label">Email</label>
+            <input class="uk-input" type="email" placeholder="Email" required />
+          </div>
+          <div class="uk-margin">
+            <label class="uk-form-label">Суроолоруңуз</label>
+            <textarea
+              class="uk-textarea"
+              placeholder="Суроону жазыңыз"
+              required
+            ></textarea>
+          </div>
+          <button
+            class="uk-button uk-button-primary uk-width-1-1"
+            type="submit"
+          >
+            Жөнөтүү
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Менин Портфолиом. Бардык укуктар корголгон.</p>
+    </footer>
+
+    <!-- UIkit JS -->
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uikit@3.21.4/dist/js/uikit-icons.min.js"></script>
+    <script>
+      // Form submit
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Суроо ийгиликтүү жөнөтүлдү! 😊");
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
